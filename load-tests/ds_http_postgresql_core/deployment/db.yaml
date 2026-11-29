@@ -112,6 +112,9 @@ data:
     FROM generate_series(1, :orders * :fanout) AS n;
 
     ANALYZE;
+    CREATE INDEX perf_item_order ON "OrderItem"("salesorderId");
+    CREATE INDEX perf_item_product ON "OrderItem"("productId");
+    CREATE INDEX perf_order_customer ON "SalesOrder"("customerId");
     CREATE TABLE seed_done (done INT);
 
 ---

@@ -122,6 +122,9 @@ data:
            1 + (n - 1) / @fanout, 1 + (CAST(n AS BIGINT) * 7) % @orders
     FROM seq WHERE n <= @orders * @fanout;
 
+    CREATE INDEX perf_item_order ON [OrderItem]([salesorderId]);
+    CREATE INDEX perf_item_product ON [OrderItem]([productId]);
+    CREATE INDEX perf_order_customer ON [SalesOrder]([customerId]);
     CREATE TABLE seed_done (done INT);
 
 ---
