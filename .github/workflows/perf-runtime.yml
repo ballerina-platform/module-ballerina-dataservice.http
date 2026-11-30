@@ -1,0 +1,35 @@
+name: Perf runtime
+
+on:
+  push:
+    branches:
+      - perf-pushdown
+    paths:
+      - "perf-runtime/**"
+      - ".github/workflows/perf-runtime.yml"
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  build:
+    name: Add the push-down packages to the runtime
+    if: ${{ github.repository_owner == 'ballerina-platform' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add the packages to the runtime of main
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE_ARTIFACT: "15130840066"
+        run: |
+          gh api "repos/${{ github.repository }}/actions/artifacts/${BASE_ARTIFACT}/zip" > base.zip
+          mkdir dist
+          unzip -q base.zip -d dist
+          cp -r perf-runtime/bala/. dist/repo/bala/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ballerina-runtime
+          path: dist/
+          retention-days: 30

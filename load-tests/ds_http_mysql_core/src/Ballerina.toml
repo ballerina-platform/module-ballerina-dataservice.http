@@ -5,6 +5,7 @@ version = "0.0.1"
 
 [build-options]
 cloud = "k8s"
+sticky = true
 
 [[platform.java25.dependency]]
 groupId = "io.ballerina.stdlib"

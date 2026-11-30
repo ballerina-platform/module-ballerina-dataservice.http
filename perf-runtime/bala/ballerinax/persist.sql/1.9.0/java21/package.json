@@ -1,0 +1,53 @@
+{
+  "organization": "ballerinax",
+  "name": "persist.sql",
+  "version": "1.9.0",
+  "licenses": [
+    "Apache-2.0"
+  ],
+  "authors": [
+    "Ballerina"
+  ],
+  "source_repository": "https://github.com/ballerina-platform/module-ballerinax-persist.sql",
+  "keywords": [
+    "persist",
+    "sql",
+    "mysql",
+    "mssql",
+    "sql-server",
+    "Vendor/Other",
+    "Area/Database",
+    "Type/Library"
+  ],
+  "export": [
+    "persist.sql"
+  ],
+  "icon": "docs/icon.png",
+  "ballerina_version": "2201.12.0",
+  "implementation_vendor": "WSO2",
+  "language_spec_version": "2024R1",
+  "platform": "java21",
+  "platformDependencies": [
+    {
+      "path": "platform/java21/persist.sql-native-1.9.0-SNAPSHOT.jar",
+      "artifactId": "persist.sql-native",
+      "groupId": "io.ballerina.stdlib",
+      "version": "1.9.0"
+    },
+    {
+      "path": "platform/java21/persist-native-1.6.0.jar",
+      "artifactId": "persist-native",
+      "groupId": "io.ballerina.stdlib",
+      "version": "1.6.0"
+    },
+    {
+      "path": "platform/java21/sql-native-1.16.0.jar",
+      "artifactId": "sql-native",
+      "groupId": "io.ballerina.stdlib",
+      "version": "1.16.0"
+    }
+  ],
+  "graalvmCompatible": true,
+  "template": false,
+  "readme": "docs/README.md"
+}

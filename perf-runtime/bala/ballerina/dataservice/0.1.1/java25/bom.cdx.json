@@ -1,0 +1,525 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:f841b032-93e9-3501-8bed-e0b11ac4d53b",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:ballerina/ballerina/dataservice@0.1.1",
+      "group": "ballerina",
+      "name": "dataservice",
+      "version": "0.1.1",
+      "purl": "pkg:ballerina/ballerina/dataservice@0.1.1"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "ballerina:jar/ballerina/dataservice/compiler-plugin/dataservice-compiler-plugin-0.1.1-SNAPSHOT.jar",
+      "name": "dataservice-compiler-plugin-0.1.1-SNAPSHOT.jar",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0f5583e6d6dca10a0ebd672f32ce1d5f76c173ebdc992d91b15ac3305f3e020d"
+        }
+      ],
+      "properties": [
+        {
+          "name": "ballerina:jar:role",
+          "value": "compiler-plugin"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ballerina:jar/ballerina/observe/observe-native-1.7.4.jar/3195e40ffd7365778b411109428acd4a5b7e7f4bdf3a0c968137cc52319e7d0d",
+      "name": "observe-native-1.7.4.jar",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3195e40ffd7365778b411109428acd4a5b7e7f4bdf3a0c968137cc52319e7d0d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/constraint@1.7.3",
+      "group": "ballerina",
+      "name": "constraint",
+      "version": "1.7.3",
+      "purl": "pkg:ballerina/ballerina/constraint@1.7.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/io@1.8.3",
+      "group": "ballerina",
+      "name": "io",
+      "version": "1.8.3",
+      "purl": "pkg:ballerina/ballerina/io@1.8.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+      "group": "ballerina",
+      "name": "jballerina.java",
+      "version": "0.0.0",
+      "purl": "pkg:ballerina/ballerina/jballerina.java@0.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/lang.__internal@0.0.0",
+      "group": "ballerina",
+      "name": "lang.__internal",
+      "version": "0.0.0",
+      "purl": "pkg:ballerina/ballerina/lang.__internal@0.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/lang.array@0.0.0",
+      "group": "ballerina",
+      "name": "lang.array",
+      "version": "0.0.0",
+      "purl": "pkg:ballerina/ballerina/lang.array@0.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/lang.object@0.0.0",
+      "group": "ballerina",
+      "name": "lang.object",
+      "version": "0.0.0",
+      "purl": "pkg:ballerina/ballerina/lang.object@0.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/lang.regexp@0.0.0",
+      "group": "ballerina",
+      "name": "lang.regexp",
+      "version": "0.0.0",
+      "purl": "pkg:ballerina/ballerina/lang.regexp@0.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/lang.value@0.0.0",
+      "group": "ballerina",
+      "name": "lang.value",
+      "version": "0.0.0",
+      "purl": "pkg:ballerina/ballerina/lang.value@0.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/log@2.17.2",
+      "group": "ballerina",
+      "name": "log",
+      "version": "2.17.2",
+      "purl": "pkg:ballerina/ballerina/log@2.17.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/observe@1.7.4",
+      "group": "ballerina",
+      "name": "observe",
+      "version": "1.7.4",
+      "purl": "pkg:ballerina/ballerina/observe@1.7.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/persist@1.7.1",
+      "group": "ballerina",
+      "name": "persist",
+      "version": "1.7.1",
+      "purl": "pkg:ballerina/ballerina/persist@1.7.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/sql@1.16.0",
+      "group": "ballerina",
+      "name": "sql",
+      "version": "1.16.0",
+      "purl": "pkg:ballerina/ballerina/sql@1.16.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:ballerina/ballerina/time@2.8.4",
+      "group": "ballerina",
+      "name": "time",
+      "version": "2.8.4",
+      "purl": "pkg:ballerina/ballerina/time@2.8.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.zaxxer/HikariCP@3.3.1",
+      "group": "com.zaxxer",
+      "name": "HikariCP",
+      "version": "3.3.1",
+      "purl": "pkg:maven/com.zaxxer/HikariCP@3.3.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "488680d72cc61ce64da5936822df74ddfe52709ac8077bbc093d9c36468b732d"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.lib/dataservice-native@0.1.1",
+      "group": "io.ballerina.lib",
+      "name": "dataservice-native",
+      "version": "0.1.1",
+      "purl": "pkg:maven/io.ballerina.lib/dataservice-native@0.1.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "61c9a7c05e45ae5c76176f7b9171d40bf3ff93a120d5988f98982477e619ff63"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/constraint-native@1.7.3",
+      "group": "io.ballerina.stdlib",
+      "name": "constraint-native",
+      "version": "1.7.3",
+      "purl": "pkg:maven/io.ballerina.stdlib/constraint-native@1.7.3",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c801e020c5bd0f9b20869ccfa6fdecb3526b5f6e3e7f5c35006aa8095cf79be8"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/io-compiler-plugin@1.8.3",
+      "group": "io.ballerina.stdlib",
+      "name": "io-compiler-plugin",
+      "version": "1.8.3",
+      "purl": "pkg:maven/io.ballerina.stdlib/io-compiler-plugin@1.8.3",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bd1516bd20dc7abeacb91096c81554998ed76d32d8e5cfe1cd3c37f464d43ba5"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/io-native@1.8.3",
+      "group": "io.ballerina.stdlib",
+      "name": "io-native",
+      "version": "1.8.3",
+      "purl": "pkg:maven/io.ballerina.stdlib/io-native@1.8.3",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "cf0446a3a16d76d16683b2975297a5dd171140675e89471536d7093bc8e800b2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/log-compiler-plugin@2.17.2",
+      "group": "io.ballerina.stdlib",
+      "name": "log-compiler-plugin",
+      "version": "2.17.2",
+      "purl": "pkg:maven/io.ballerina.stdlib/log-compiler-plugin@2.17.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e65d00d66aaac9f1bffa9618a833af74ba12f0722d13ba3c10e8372fa302fc64"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/log-native@2.17.2",
+      "group": "io.ballerina.stdlib",
+      "name": "log-native",
+      "version": "2.17.2",
+      "purl": "pkg:maven/io.ballerina.stdlib/log-native@2.17.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "136747439b7fff5ab687e94a1b3990e6cab9d0e3946a0b199de4f4bae9cbdc99"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/persist-native@1.7.1",
+      "group": "io.ballerina.stdlib",
+      "name": "persist-native",
+      "version": "1.7.1",
+      "purl": "pkg:maven/io.ballerina.stdlib/persist-native@1.7.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ebf874aaf20fe2539e5e6ce56a65e876a292687deac11678e6a28989413bc748"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/sql-native@1.16.0",
+      "group": "io.ballerina.stdlib",
+      "name": "sql-native",
+      "version": "1.16.0",
+      "purl": "pkg:maven/io.ballerina.stdlib/sql-native@1.16.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "264c4048a50e9062883e02281e40b4861c15f7977ac4cbbb7ebe07d0eb24e7c4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.ballerina.stdlib/time-native@2.8.4",
+      "group": "io.ballerina.stdlib",
+      "name": "time-native",
+      "version": "2.8.4",
+      "purl": "pkg:maven/io.ballerina.stdlib/time-native@2.8.4",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "aaa9c336343e296b5d459a4581c8d0a1b2456ca3890deb86d7c151ebeef3ef84"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.opentelemetry.semconv/opentelemetry-semconv@1.21.0-alpha",
+      "group": "io.opentelemetry.semconv",
+      "name": "opentelemetry-semconv",
+      "version": "1.21.0-alpha",
+      "purl": "pkg:maven/io.opentelemetry.semconv/opentelemetry-semconv@1.21.0-alpha",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f10a7ea465998c0efea87307944fd23b2f7415eace50671e140968f485f8bdfc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.opentelemetry/opentelemetry-sdk-common@1.32.0",
+      "group": "io.opentelemetry",
+      "name": "opentelemetry-sdk-common",
+      "version": "1.32.0",
+      "purl": "pkg:maven/io.opentelemetry/opentelemetry-sdk-common@1.32.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c7575c999d511c4b43ca2966ffbb123dc1c7581d828bb7487062cacef40c20b2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.opentelemetry/opentelemetry-sdk-testing@1.32.0",
+      "group": "io.opentelemetry",
+      "name": "opentelemetry-sdk-testing",
+      "version": "1.32.0",
+      "purl": "pkg:maven/io.opentelemetry/opentelemetry-sdk-testing@1.32.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e0f8a0a84d2e3df6f0f0475a0a9982575db87fe7b25b2620f888a554a49246b3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/io.opentelemetry/opentelemetry-sdk-trace@1.32.0",
+      "group": "io.opentelemetry",
+      "name": "opentelemetry-sdk-trace",
+      "version": "1.32.0",
+      "purl": "pkg:maven/io.opentelemetry/opentelemetry-sdk-trace@1.32.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "67742b59070abc018b2204756ab3df73f1736e87771d43af7240120850c7e6ce"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "ballerina:jar/ballerina/dataservice/compiler-plugin/dataservice-compiler-plugin-0.1.1-SNAPSHOT.jar",
+      "dependsOn": []
+    },
+    {
+      "ref": "ballerina:jar/ballerina/observe/observe-native-1.7.4.jar/3195e40ffd7365778b411109428acd4a5b7e7f4bdf3a0c968137cc52319e7d0d",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/constraint@1.7.3",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:maven/io.ballerina.stdlib/constraint-native@1.7.3"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/dataservice@0.1.1",
+      "dependsOn": [
+        "ballerina:jar/ballerina/dataservice/compiler-plugin/dataservice-compiler-plugin-0.1.1-SNAPSHOT.jar",
+        "pkg:ballerina/ballerina/constraint@1.7.3",
+        "pkg:ballerina/ballerina/io@1.8.3",
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/lang.array@0.0.0",
+        "pkg:ballerina/ballerina/lang.regexp@0.0.0",
+        "pkg:ballerina/ballerina/log@2.17.2",
+        "pkg:ballerina/ballerina/persist@1.7.1",
+        "pkg:ballerina/ballerina/sql@1.16.0",
+        "pkg:ballerina/ballerina/time@2.8.4",
+        "pkg:maven/io.ballerina.lib/dataservice-native@0.1.1"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/io@1.8.3",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/lang.value@0.0.0",
+        "pkg:maven/io.ballerina.stdlib/io-compiler-plugin@1.8.3",
+        "pkg:maven/io.ballerina.stdlib/io-native@1.8.3"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/lang.__internal@0.0.0",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/lang.object@0.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/lang.array@0.0.0",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/lang.__internal@0.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/lang.object@0.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/lang.regexp@0.0.0",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/lang.value@0.0.0",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/log@2.17.2",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/io@1.8.3",
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/lang.value@0.0.0",
+        "pkg:ballerina/ballerina/observe@1.7.4",
+        "pkg:maven/io.ballerina.stdlib/log-compiler-plugin@2.17.2",
+        "pkg:maven/io.ballerina.stdlib/log-native@2.17.2"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/observe@1.7.4",
+      "dependsOn": [
+        "ballerina:jar/ballerina/observe/observe-native-1.7.4.jar/3195e40ffd7365778b411109428acd4a5b7e7f4bdf3a0c968137cc52319e7d0d",
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:maven/io.opentelemetry.semconv/opentelemetry-semconv@1.21.0-alpha",
+        "pkg:maven/io.opentelemetry/opentelemetry-sdk-common@1.32.0",
+        "pkg:maven/io.opentelemetry/opentelemetry-sdk-testing@1.32.0",
+        "pkg:maven/io.opentelemetry/opentelemetry-sdk-trace@1.32.0"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/persist@1.7.1",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:maven/io.ballerina.stdlib/persist-native@1.7.1"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/sql@1.16.0",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/io@1.8.3",
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:ballerina/ballerina/lang.object@0.0.0",
+        "pkg:ballerina/ballerina/time@2.8.4",
+        "pkg:maven/com.zaxxer/HikariCP@3.3.1",
+        "pkg:maven/io.ballerina.stdlib/sql-native@1.16.0"
+      ]
+    },
+    {
+      "ref": "pkg:ballerina/ballerina/time@2.8.4",
+      "dependsOn": [
+        "pkg:ballerina/ballerina/jballerina.java@0.0.0",
+        "pkg:maven/io.ballerina.stdlib/time-native@2.8.4"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.zaxxer/HikariCP@3.3.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.lib/dataservice-native@0.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/constraint-native@1.7.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/io-compiler-plugin@1.8.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/io-native@1.8.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/log-compiler-plugin@2.17.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/log-native@2.17.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/persist-native@1.7.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/sql-native@1.16.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.ballerina.stdlib/time-native@2.8.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.opentelemetry.semconv/opentelemetry-semconv@1.21.0-alpha",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.opentelemetry/opentelemetry-sdk-common@1.32.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.opentelemetry/opentelemetry-sdk-testing@1.32.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.opentelemetry/opentelemetry-sdk-trace@1.32.0",
+      "dependsOn": []
+    }
+  ]
+}

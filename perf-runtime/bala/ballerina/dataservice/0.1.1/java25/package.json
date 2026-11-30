@@ -1,0 +1,38 @@
+{
+  "organization": "ballerina",
+  "name": "dataservice",
+  "version": "0.1.1",
+  "licenses": [
+    "Apache-2.0"
+  ],
+  "authors": [
+    "Ballerina"
+  ],
+  "source_repository": "https://github.com/ballerina-platform/module-ballerina-dataservice",
+  "keywords": [
+    "dataservice",
+    "persist",
+    "data",
+    "Type/Library",
+    "Area/Database",
+    "Name/Data Service"
+  ],
+  "export": [
+    "dataservice"
+  ],
+  "ballerina_version": "2201.14.0",
+  "implementation_vendor": "WSO2",
+  "language_spec_version": "2024R1",
+  "platform": "java25",
+  "platformDependencies": [
+    {
+      "path": "platform/java25/dataservice-native-0.1.1-SNAPSHOT.jar",
+      "artifactId": "dataservice-native",
+      "groupId": "io.ballerina.lib",
+      "version": "0.1.1"
+    }
+  ],
+  "graalvmCompatible": true,
+  "template": false,
+  "readme": "docs/README.md"
+}
