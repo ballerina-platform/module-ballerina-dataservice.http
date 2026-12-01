@@ -1,0 +1,10 @@
+[package]
+org = "wso2"
+name = "ds_http_mysql_rel_pushdown"
+version = "0.0.1"
+
+[build-options]
+cloud = "k8s"
+
+[[platform.java25.dependency]]
+path = "libs/persist.sql-native-1.9.0-SNAPSHOT.jar"

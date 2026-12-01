@@ -1,0 +1,9 @@
+[ds_http_postgresql_rel]
+host = "perf-db"
+port = 5432
+user = "postgres"
+password = "password"
+database = "perf"
+
+[ds_http_postgresql_rel.dataserviceConfig]
+port = 9090

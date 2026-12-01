@@ -1,0 +1,12 @@
+get_by_key	GET	/bare/get_by_key/${__Random(1,ORDERS)}	
+to_one	GET	/bare/to_one/${__Random(1,ORDERS)}	
+many_to_many	GET	/bare/many_to_many/${__Random(1,ORDERS)}	
+many_to_many_rev	GET	/bare/many_to_many_rev/${__Random(1,ORDERS)}	
+one_one_fk	GET	/bare/one_one_fk/${__Random(1,ORDERS)}	
+one_one_fk_20	GET	/bare/one_one_fk_list?size=20&offset=${__Random(0,1000)}	
+one_one_inv	GET	/bare/one_one_inv/${__Random(1,ORDERS)}	
+one_one_inv_20	GET	/bare/one_one_inv_list?size=20&offset=${__Random(0,1000)}	
+to_one_20	GET	/bare/to_one_list?size=20&offset=${__Random(0,1000)}	
+one_many	GET	/bare/one_many/${__Random(1,10000)}	
+many_many_rev	GET	/bare/many_many_rev/${__Random(1,ORDERS)}	
+to_many_20_u7@7	GET	/bare/to_many?size=20&offset=${__Random(0,1000)}	

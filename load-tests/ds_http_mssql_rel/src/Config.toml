@@ -1,0 +1,9 @@
+[ds_http_mssql_rel]
+host = "perf-db"
+port = 1433
+user = "sa"
+password = "Perf@12345"
+database = "perf"
+
+[ds_http_mssql_rel.dataserviceConfig]
+port = 9090

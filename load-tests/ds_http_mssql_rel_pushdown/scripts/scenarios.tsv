@@ -1,0 +1,13 @@
+get_by_key	GET	/api/salesOrders/${__Random(1,ORDERS)}	
+to_one	GET	/api/salesOrders/${__Random(1,ORDERS)}?fields=status,total,customer	
+many_to_many	GET	/api/orderItems?filter=%7B%22salesorderId%22%3A%7B%22eq%22%3A${__Random(1,ORDERS)}%7D%7D&fields=quantity,product.name	
+many_to_many_rev	GET	/api/products/${__Random(1,ORDERS)}?fields=name,orderItems	
+one_one_fk	GET	/api/shipments/${__Random(1,ORDERS)}?fields=carrier,salesOrder	
+one_one_fk_20	GET	/api/shipments?size=20&offset=${__Random(0,1000)}&fields=carrier,salesOrder	
+one_one_inv	GET	/api/salesOrders/${__Random(1,ORDERS)}?fields=status,shipment	
+one_one_inv_20	GET	/api/salesOrders?size=20&offset=${__Random(0,1000)}&fields=status,shipment	
+to_one_20	GET	/api/salesOrders?size=20&offset=${__Random(0,1000)}&fields=status,total,customer	
+one_many	GET	/api/customers/${__Random(1,10000)}?fields=name,orders	
+many_many_rev	GET	/api/orderItems?filter=%7B%22productId%22%3A%7B%22eq%22%3A${__Random(1,ORDERS)}%7D%7D&fields=quantity,salesOrder.status	
+to_many_20	GET	/api/salesOrders?size=20&offset=${__Random(0,1000)}&fields=status,total,items	
+to_many_20_u7@7	GET	/api/salesOrders?size=20&offset=${__Random(0,1000)}&fields=status,total,items	
