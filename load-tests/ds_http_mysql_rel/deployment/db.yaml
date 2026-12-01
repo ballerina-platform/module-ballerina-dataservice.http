@@ -132,6 +132,7 @@ data:
            DATE_ADD('2023-01-03', INTERVAL n % 1095 DAY), 1 + (n * 7) % @orders
     FROM seq;
 
+    ANALYZE TABLE Customer, Product, SalesOrder, OrderItem, Shipment;
     CREATE TABLE seed_done (done INT);
 
 ---
