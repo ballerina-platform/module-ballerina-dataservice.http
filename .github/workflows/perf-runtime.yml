@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - perf-pushdown
+      - perf-tomany
     paths:
       - "perf-runtime/**"
       - ".github/workflows/perf-runtime.yml"

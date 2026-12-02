@@ -1,0 +1,7 @@
+get_by_key	GET	/bare/get_by_key/${__Random(1,ORDERS)}	
+to_one_20	GET	/bare/to_one_list?size=20&offset=${__Random(0,1000)}	
+one_many	GET	/bare/one_many/${__Random(1,10000)}	
+to_many_20_u7@7	GET	/bare/to_many?size=20&offset=${__Random(0,1000)}	
+to_many_100_u7@7	GET	/bare/to_many?size=100&offset=${__Random(0,1000)}	
+to_many_20	GET	/bare/to_many?size=20&offset=${__Random(0,1000)}	
+to_many_100	GET	/bare/to_many?size=100&offset=${__Random(0,1000)}	

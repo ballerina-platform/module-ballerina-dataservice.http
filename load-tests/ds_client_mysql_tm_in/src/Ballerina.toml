@@ -1,0 +1,11 @@
+[package]
+org = "wso2"
+name = "ds_client_mysql_tm_in"
+version = "0.0.1"
+
+[build-options]
+cloud = "k8s"
+sticky = true
+
+[[platform.java25.dependency]]
+path = "libs/persist.sql-native-1.9.2-SNAPSHOT.jar"
