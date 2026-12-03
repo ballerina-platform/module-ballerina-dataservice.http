@@ -1,0 +1,9 @@
+{
+  "plugin_id": "persist.sql-compiler-plugin",
+  "plugin_class": "io.ballerina.stdlib.persist.sql.compiler.PersistSqlCompilerPlugin",
+  "dependency_paths": [
+    "compiler-plugin/libs/persist.sql-compiler-plugin-1.8.1-SNAPSHOT.jar",
+    "compiler-plugin/libs/persist-native-1.6.0.jar",
+    "compiler-plugin/libs/persist-compiler-plugin-1.6.0.jar"
+  ]
+}
