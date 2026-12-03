@@ -1,0 +1,13 @@
+list_100	GET	/api/salesOrders?size=100&offset=${__Random(0,1000)}	
+wide_2_fields	GET	/api/products?size=100&offset=${__Random(0,1000)}&fields=name,num01	
+wide_all	GET	/api/products?size=100&offset=${__Random(0,1000)}	
+sel_1_int	GET	/api/products?size=100&offset=${__Random(0,1000)}&fields=num01	
+sel_1_text	GET	/api/products?size=100&offset=${__Random(0,1000)}&fields=description	
+sel_7_ints	GET	/api/products?size=100&offset=${__Random(0,1000)}&fields=num01,num02,num03,num04,num05,num06,num07	
+sel_6_decimals	GET	/api/products?size=100&offset=${__Random(0,1000)}&fields=dec01,dec02,dec03,dec04,dec05,dec06	
+sel_14_strings	GET	/api/products?size=100&offset=${__Random(0,1000)}&fields=attr01,attr02,attr03,attr04,attr05,attr06,attr07,attr08,attr09,attr10,attr11,attr12,attr13,attr14	
+sel_8_mixed	GET	/api/products?size=100&offset=${__Random(0,1000)}&fields=name,attr01,attr02,attr03,num01,num02,dec01,dec02	
+sel_16_mixed	GET	/api/products?size=100&offset=${__Random(0,1000)}&fields=name,attr01,attr02,attr03,attr04,attr05,attr06,attr07,num01,num02,num03,num04,dec01,dec02,dec03,dec04	
+sel_30_no_text	GET	/api/products?size=100&offset=${__Random(0,1000)}&fields=name,attr01,attr02,attr03,attr04,attr05,attr06,attr07,attr08,attr09,attr10,attr11,attr12,attr13,attr14,num01,num02,num03,num04,num05,num06,num07,dec01,dec02,dec03,dec04,dec05,dec06	
+sel_2_by_key	GET	/api/products/${__Random(1,ORDERS)}?fields=name,num01	
+sel_narrow_2	GET	/api/customers?size=100&offset=${__Random(0,1000)}&fields=name,tier	

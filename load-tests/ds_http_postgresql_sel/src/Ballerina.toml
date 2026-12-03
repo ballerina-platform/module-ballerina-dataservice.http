@@ -1,0 +1,13 @@
+[package]
+org = "wso2"
+name = "ds_http_postgresql_sel"
+version = "0.0.1"
+
+[build-options]
+cloud = "k8s"
+sticky = true
+
+[[platform.java25.dependency]]
+groupId = "io.ballerina.stdlib"
+artifactId = "persist.sql-native"
+version = "1.8.0"
