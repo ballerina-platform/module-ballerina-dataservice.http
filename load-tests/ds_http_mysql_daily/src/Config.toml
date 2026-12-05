@@ -1,0 +1,9 @@
+[ds_http_mysql_daily]
+host = "perf-db"
+port = 3306
+user = "root"
+password = "password"
+database = "perf"
+
+[ds_http_mysql_daily.dataserviceConfig]
+port = 9090
