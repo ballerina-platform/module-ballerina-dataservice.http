@@ -74,6 +74,8 @@ Each exposed entity is a collection named after it, with the first word in lower
 | Update | `PATCH /api/employees/{id}` with the fields to change | `200`, the updated record |
 | Delete | `DELETE /api/employees/{id}` | `200`, the deleted record |
 
+Update and delete answer `204` with no body when the entity does not allow read, or, with auth, when the caller has no read scope; create then answers `201` with no body. Update also answers `204` when the record is saved but cannot be read back.
+
 An entity with a composite key takes one path segment per key field. An operation that `@dataservice:Expose` does not allow is answered with `405`. A relation is served only when both of its entities are exposed and allow read. `OPTIONS /api` answers with a `Link` header that names the OpenAPI definition and Swagger UI of the service.
 
 List takes these query parameters:
@@ -82,7 +84,7 @@ List takes these query parameters:
 |---|---|---|
 | `filter` | `filter={"name":{"startsWith":"A"},"hiredOn":{"gte":"2024-01-01"}}` | A JSON object of field conditions: `eq`, `ne`, `anyOf`, `lt`, `lte`, `gt`, `gte`, `contains`, `startsWith` and `isNull` |
 | `sort` | `sort=name,-hiredOn` | Field names; `-` sorts a field descending |
-| `size`, `offset` | `size=20&offset=40` | The page size, `100` by default and at most `1000`, and the records to skip |
+| `size`, `offset` | `size=20&offset=40` | The page size and the records to skip. Without `size`, a page holds `pageSize` records, `100` by default, and `size` is at most `maxPageSize`, `1000` by default; both are runtime settings |
 | `fields` | `fields=name,email,department` | The fields to return; a relation name includes the related record |
 
 For the details, see the [specification](https://github.com/ballerina-platform/module-ballerina-dataservice.http/blob/main/docs/spec/spec.md).
