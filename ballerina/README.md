@@ -65,7 +65,7 @@ Each exposed entity is a collection named after it, with the first word in lower
 | Update | `PATCH /api/employees/{id}` with the fields to change | `200`, the updated record |
 | Delete | `DELETE /api/employees/{id}` | `200`, the deleted record |
 
-Update and delete answer `204` with no body when the entity does not allow read, or, with auth, when the caller has no read scope; create then answers `201` with no body. Update also answers `204` when the record is saved but cannot be read back.
+The table shows the responses when the caller can read the entity. When the entity does not allow read, or, with auth, when the caller has no read scope, the response has no body: create answers `201`, and update and delete answer `204`. Update also answers `204` when the record is saved but cannot be read back.
 
 An entity with a composite key takes one path segment per key field. An operation that `@dataservice:Expose` does not allow is answered with `405`. A relation is served only when both of its entities are exposed and allow read. `OPTIONS /api` answers with a `Link` header that names the OpenAPI definition and Swagger UI of the service.
 
