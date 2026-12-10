@@ -62,7 +62,7 @@ dependencies = [
 [[package]]
 org = "ballerina"
 name = "dataservice"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
 	{org = "ballerina", name = "constraint"},
 	{org = "ballerina", name = "io"},
@@ -80,7 +80,7 @@ modules = [
 [[package]]
 org = "ballerina"
 name = "dataservice.http"
-version = "0.1.1"
+version = "1.0.0"
 dependencies = [
 	{org = "ballerina", name = "auth"},
 	{org = "ballerina", name = "dataservice"},
